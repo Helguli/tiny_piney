@@ -1,0 +1,6 @@
+.pio
+.cache
+gerber
+compile_commands.json
+*backups
+*kicad_prl
